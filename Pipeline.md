@@ -2,7 +2,7 @@
 
 # Pre-Productie
 
-## Afspraken
+### Afspraken
 Aan het start van het project hebben wij een taak verdeling bedacht. Voor de developers is Timo de leaddeveloper, Damon is de scrum master en Leon is een developer. Voor de Artist hebben ze besloten dat Julia de product owner is, dat Nisa de scrummaster is en dan Luca de artlead is.
 
 ### Communicatie
