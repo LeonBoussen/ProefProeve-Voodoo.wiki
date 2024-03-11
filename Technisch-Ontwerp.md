@@ -25,5 +25,5 @@ De coins spawnen op willekeurige locaties in de chunks. Wanneer de speler (De ha
 
 # Chunks
 
-** Chunk Spawner
+## Chunk Spawner
 
