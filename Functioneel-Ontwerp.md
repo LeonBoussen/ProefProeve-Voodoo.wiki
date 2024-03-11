@@ -1,3 +1,4 @@
+[Home](https://github.com/LeonBoussen/ProefProeve-Voodoo/wiki)
 ## Game Beschrijving
 
 Je bent een visser die vissen wil gaan vangen. Je gaat een oneindige loop in om coins en vissen te vangen. Het moment dat je een vis vangt ga je terug na het begin want je heb natuurlijk 1 haak. Je moet alle vis soorten collecten zodat je betere rewards kan krijgen en je je vissen boekje kan voltooien. Met coins verzamelen kan je dingen vrijspelen in het spel die je kunnen helpen om verder te komen. Je zou ook alle vissen kunnen vermijden zodat je niet terug omhoog gaat om een zo hoog mogelijke score te krijgen en jezelf op de leaderbords kan zetten als beste speler. 
