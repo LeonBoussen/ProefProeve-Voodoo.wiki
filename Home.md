@@ -4,3 +4,5 @@ Welcome to the ProefProeve-Voodoo wiki!
 [_**Func Design**_](https://github.com/LeonBoussen/ProefProeve-Voodoo/wiki/Functioneel-Ontwerp)
 
 [_**Technish Design**_](https://github.com/LeonBoussen/ProefProeve-Voodoo/wiki/Technisch-Ontwerp)
+
+[_**Pipeline**_](https://github.com/LeonBoussen/ProefProeve-Voodoo/wiki/Pipeline)
