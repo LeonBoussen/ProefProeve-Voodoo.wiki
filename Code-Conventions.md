@@ -7,6 +7,7 @@ Private ...
 
 ## Type Variabelen
 Float
+
 misschien vector 3
 
 
