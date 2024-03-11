@@ -23,3 +23,7 @@ De vissen spawnen op een willekeurige locatie in de chunks en bewegen met een an
 
 De coins spawnen op willekeurige locaties in de chunks. Wanneer de speler (De haak) tegen een coin aankomt, pakt de speler het automatisch op en slaat het op in de coin counter. Het doel van de coins is om skins te kunnen kopen in de ingame store.
 
+# Chunks
+
+** Chunk Spawner
+
