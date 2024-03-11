@@ -1,4 +1,6 @@
-[_**Trello**_](https://trello.com/b/la4o6T4N/exam-voodoo)Welcome to the ProefProeve-Voodoo wiki!
+Welcome to the ProefProeve-Voodoo wiki!
+
+[_**Trello**_](https://trello.com/b/la4o6T4N/exam-voodoo)
 
 ## Documentatie
 [_**Func Design**_](https://github.com/LeonBoussen/ProefProeve-Voodoo/wiki/Functioneel-Ontwerp)
