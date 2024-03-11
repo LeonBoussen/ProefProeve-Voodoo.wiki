@@ -2,7 +2,9 @@
 
 ## Variabelen
 Public ...
+
 Private ...
+
 [SerializeField] private
 
 ## Type Variabelen
