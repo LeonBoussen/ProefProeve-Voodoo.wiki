@@ -7,4 +7,4 @@ Welcome to the ProefProeve-Voodoo wiki!
 
 [_**Pipeline**_](https://github.com/LeonBoussen/ProefProeve-Voodoo/wiki/Pipeline)
 
-[_**Visual Sheet**_](https://github.com/LeonBoussen/ProefProeve-Voodoo/wiki/_new)
+[_**Visual Sheet**_](https://github.com/LeonBoussen/ProefProeve-Voodoo/wiki/Visual-Sheet)
