@@ -1,4 +1,4 @@
-[_**Home**_](https://github.com/LeonBoussen/ProefProeve-Voodoo/wiki)
+[**Home**](https://github.com/LeonBoussen/ProefProeve-Voodoo/wiki)
 
 # De Fisherman
 De Fisherman is onze speler die in zijn vrije tijd aan het vissen is.
