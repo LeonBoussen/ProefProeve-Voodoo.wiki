@@ -6,3 +6,5 @@ Welcome to the ProefProeve-Voodoo wiki!
 [_**Technish Design**_](https://github.com/LeonBoussen/ProefProeve-Voodoo/wiki/Technisch-Ontwerp)
 
 [_**Pipeline**_](https://github.com/LeonBoussen/ProefProeve-Voodoo/wiki/Pipeline)
+
+[_**Visual Sheet**_](https://github.com/LeonBoussen/ProefProeve-Voodoo/wiki/_new)
