@@ -5,7 +5,7 @@ De Fisherman is onze speler die in zijn vrije tijd aan het vissen is.
 
 # Control Keybinds
 
-* **Finger Touch**: Haak Bewegen
+* **Finger Touch/Touchscreen**: Haak Bewegen
 
 # Uitleg Controls
 
