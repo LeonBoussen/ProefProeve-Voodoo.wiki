@@ -16,3 +16,5 @@ Welcome to the ProefProeve-Voodoo wiki!
 
 [_**Visual Sheet**_](https://github.com/LeonBoussen/ProefProeve-Voodoo/wiki/Visual-Sheet)
 
+[_**Code Conventions**_](https://github.com/LeonBoussen/ProefProeve-Voodoo/wiki/Code-Conventions)
+
