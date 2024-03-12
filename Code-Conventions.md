@@ -12,7 +12,7 @@ Private ...
 ## Type Variabelen
 Float
 
-misschien vector 3
+Vector 3
 
 
 ## Comments
