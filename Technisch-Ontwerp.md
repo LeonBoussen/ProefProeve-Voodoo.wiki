@@ -29,3 +29,4 @@ De coins spawnen op willekeurige locaties in de chunks. Wanneer de speler (De ha
 
 ## Chunk Spawner
 
+De chunks bewegen met een vooraf bepaalde snelheid omhoog en wanneer de chunk van het scherm af is dan raakt hij de ChunkManager en die Destroyed de oude chunk en kiest uit een array van chunks een nieuwe chunk prefab om te spawnen onderaan het scherm die dan ook weer naar boven gaat.
