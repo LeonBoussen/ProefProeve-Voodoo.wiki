@@ -19,5 +19,7 @@ Wij werken in Unity Engine 2022.3.19f1
 Wij hebben gekozen voor deze engine en versie omdat, Unity werkt beter in 2d vinden wij, en wij hebben deze versie gekozen vanwege de long time support vanuit Unity.
 
 ## 2D Art
+We hebben voor een 2D stylised vector inspired style gekozen. Dit omdat het makkelijk is en goed oogt voor een mobile game. Elke artist heeft met procreate gewerkt. Ook hebben we ons tijdens productie aan de styleguide gehouden. 
 
 ## Animation
+Voor de animatie hebben we gekozen voor een stopmotion style, 2 fps. Dit hebben we ook gemaakt in Procreate. De reden om het simpel te houden is omdat het spel heel snel gaat en je niet iets opmerkt van de animaties van de creatures en de planten. Dit scheelde ons veel tijd. 
