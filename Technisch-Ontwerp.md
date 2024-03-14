@@ -13,6 +13,8 @@ De Fisherman is onze speler die in zijn vrije tijd aan het vissen is.
 
 Met je vinger kan je de haak bewegen in de X en Y ass door met je vinger over het scherm te slepen van je telefoon.
 
+![Visual Sheet Player](https://raw.githubusercontent.com/LeonBoussen/ProefProeve-Voodoo/Damon/visual%20sheets/Player.jpg)
+
 # Collectables
 
 In onze game heb je 2 verschillende collectables namenlijk: Vissen en Coins.
